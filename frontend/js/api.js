@@ -12,6 +12,22 @@ const API = (() => {
     }
   }
 
+  async function mockRequest(path, options = {}) {
+    if (!window.MockAPI || typeof window.MockAPI.handle !== "function") return null;
+    const method = (options.method || "GET").toUpperCase();
+    let body = options.body;
+    if (typeof body === "string") {
+      try { body = JSON.parse(body); } catch (_) {}
+    }
+    // FormData (homework image) -> plain object
+    if (body instanceof FormData) {
+      const obj = {};
+      for (const [k, v] of body.entries()) obj[k] = typeof v === "string" ? v : (v && v.name ? `[image:${v.name}]` : "[file]");
+      body = obj;
+    }
+    return await window.MockAPI.handle(method, path, body);
+  }
+
   async function request(path, options = {}) {
     const { method = "GET", body, headers = {}, signal } = options;
     const init = {
@@ -35,6 +51,8 @@ const API = (() => {
       response = await fetch(path, init);
     } catch (error) {
       if (error && error.name === "AbortError") throw error;
+      // No backend reachable (e.g. GitHub Pages static demo) -> local mock.
+      if (window.MockAPI) return await mockRequest(path, options);
       throw new ApiError(
         "We couldn't reach the EduAI server. Make sure it is running, then try again.",
         0,
@@ -50,6 +68,11 @@ const API = (() => {
       } catch (_) {
         data = null;
       }
+    }
+
+    // Static hosting (GitHub Pages) returns 404/405 HTML for /api/* -> use mock.
+    if (!response.ok && window.MockAPI && (!contentType.includes("application/json") || response.status === 404 || response.status === 405)) {
+      try { return await mockRequest(path, options); } catch (e) { /* fall through to real error */ }
     }
 
     if (!response.ok) {
