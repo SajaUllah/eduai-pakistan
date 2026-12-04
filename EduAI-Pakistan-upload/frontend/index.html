@@ -1,0 +1,604 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a16">
+  <meta name="description" content="EduAI Pakistan â€” an AI study partner for Pakistani university students. Ask questions in English or Urdu, get step-by-step homework help, take timed mock tests and track your progress.">
+  <title>EduAI Pakistan â€” Your AI study partner</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/landing.css">
+</head>
+<body class="lp-body">
+
+  <header class="site-header" id="siteHeader">
+    <div class="lp-wrap nav-inner">
+      <a class="brand" href="/" aria-label="EduAI Pakistan home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+            <path d="M4 6c2.7-1 5.3-.9 8 .3 2.7-1.2 5.3-1.3 8-.3v12c-2.7-1-5.3-.9-8 .3-2.7-1.2-5.3-1.3-8-.3V6Z"/>
+            <path d="M12 6.3v12"/>
+          </svg>
+        </span>
+        <span><span class="brand-name">EduAI</span><span class="brand-tag">Pakistan</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#subjects">Programmes</a>
+        <a href="#practice">Mock tests</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions" data-auth-actions="desktop">
+        <a class="btn btn-ghost" href="/login">Sign in</a>
+        <a class="btn btn-primary" href="/register">Get started free</a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">â˜°</button>
+    </div>
+
+    <div class="lp-mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#subjects">Programmes</a>
+      <a href="#practice">Mock tests</a>
+      <a href="#faq">FAQ</a>
+      <div data-auth-actions="mobile" style="display:grid;gap:8px;margin-top:8px;">
+        <a class="btn btn-outline btn-block" href="/login">Sign in</a>
+        <a class="btn btn-primary btn-block" href="/register">Get started free</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero ------------------------------------------------------------- -->
+    <section class="lp-hero">
+      <div class="lp-hero-glow one"></div>
+      <div class="lp-hero-glow two"></div>
+
+      <div class="lp-wrap lp-hero-inner">
+        <div class="lp-hero-copy">
+          <span class="lp-badge"><span class="dot"></span> Built for Pakistani students Â· Free to start</span>
+
+          <h1>Your syllabus, <em>explained</em> by a tutor that never sleeps.</h1>
+
+          <p class="lp-lead">
+            Ask any question in English or Urdu, get step-by-step homework help,
+            and practise with timed mock tests built around your degree â€” all in
+            one calm, focused study space.
+          </p>
+
+          <div class="lp-hero-cta">
+            <a class="btn btn-primary btn-lg" href="/register">Start learning free <span aria-hidden="true">â†’</span></a>
+            <a class="btn btn-outline btn-lg" href="#how">See how it works</a>
+          </div>
+
+          <div class="lp-micro">âœ“ No credit card &nbsp;Â·&nbsp; âœ“ 10 free tutor chats &nbsp;Â·&nbsp; âœ“ Works in English and Urdu</div>
+
+          <div class="lp-proof">
+            <div class="lp-avatars" aria-hidden="true">
+              <span>AK</span><span>HM</span><span>FN</span><span>ZS</span><span>+12k</span>
+            </div>
+            <div>
+              <div class="lp-stars" aria-label="Rated 4.9 out of 5">â˜…â˜…â˜…â˜…â˜…</div>
+              <strong>12,400+ students studying smarter</strong>
+              <small>BSCS, BSAI, BSSE and BSDS students across Pakistan</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="lp-preview" aria-hidden="true">
+            <div class="lp-preview-top">
+              <span class="lp-dot red"></span>
+              <span class="lp-dot orange"></span>
+              <span class="lp-dot green"></span>
+              <span class="lp-url">eduai.pk/dashboard</span>
+            </div>
+            <div class="lp-preview-inner">
+              <div class="lp-preview-side">
+                <span class="lp-side-logo">âœ¦</span>
+                <span class="lp-side-ico active">âŒ‚</span>
+                <span class="lp-side-ico">âœ¦</span>
+                <span class="lp-side-ico">â–¤</span>
+                <span class="lp-side-ico">âŒ</span>
+                <span class="lp-side-ico">â—Ž</span>
+              </div>
+              <div class="lp-preview-content">
+                <div class="lp-preview-greet">
+                  <div>
+                    <strong>Assalam-o-Alaikum, Saja</strong>
+                    <small>Wednesday Â· 2 December</small>
+                  </div>
+                  <span class="pill orange">ðŸ”¥ 7 days</span>
+                </div>
+
+                <div class="lp-preview-stats">
+                  <div class="lp-stat">
+                    <small>Questions</small>
+                    <strong>146</strong>
+                  </div>
+                  <div class="lp-stat">
+                    <small>Avg. score</small>
+                    <strong>82% <b>+4%</b></strong>
+                  </div>
+                  <div class="lp-stat">
+                    <small>Sessions left</small>
+                    <strong>4 <b>free</b></strong>
+                  </div>
+                </div>
+
+                <div class="lp-preview-chart">
+                  <div class="row-between">
+                    <strong>This week</strong>
+                    <small>18 activities</small>
+                  </div>
+                  <div class="lp-chart">
+                    <i style="height:38%"></i>
+                    <i style="height:62%"></i>
+                    <i style="height:48%"></i>
+                    <i style="height:76%"></i>
+                    <i style="height:58%"></i>
+                    <i style="height:88%"></i>
+                    <i class="today" style="height:70%"></i>
+                  </div>
+                  <div class="lp-chart-labels">
+                    <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                  </div>
+                </div>
+
+                <div class="lp-preview-chat">
+                  <span class="mini-ico">âœ¦</span>
+                  <div>
+                    <strong>Binary Search Tree</strong>
+                    <small>In-order traversal gives sorted outputâ€¦</small>
+                  </div>
+                  <span class="pill purple" style="margin-left:auto;padding:2px 6px;font-size:7px;">AI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lp-float one">
+            <span class="ico">ðŸ”¥</span>
+            <div><strong>7-day streak</strong><small>Longest this semester</small></div>
+          </div>
+          <div class="lp-float two">
+            <span class="ico">âœ“</span>
+            <div><strong>BST mastered</strong><small>Module completed</small></div>
+          </div>
+          <div class="lp-float three">
+            <span class="ico">âœ¦</span>
+            <div><strong>AI tutor online</strong><small>Answers in seconds</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- University strip -------------------------------------------------- -->
+    <div class="lp-logos">
+      <div class="lp-wrap lp-logo-row">
+        <span class="lp-logo-label">Built around the courses students actually take at</span>
+        <span class="lp-logo">NUST<small>NET PREP</small></span>
+        <span class="lp-logo">FAST<small>NUCES</small></span>
+        <span class="lp-logo">COMSATS<small>UNIVERSITY</small></span>
+        <span class="lp-logo">UET<small>LAHORE</small></span>
+        <span class="lp-logo">LUMS<small>LAHORE</small></span>
+        <span class="lp-logo">IBA<small>KARACHI</small></span>
+      </div>
+    </div>
+
+    <!-- Features ---------------------------------------------------------- -->
+    <section class="lp-section" id="features">
+      <div class="lp-wrap">
+        <div class="lp-section-head reveal">
+          <span class="lp-tag">Everything in one place</span>
+          <h2>From blank page to <span class="gradient-text">full marks.</span></h2>
+          <p class="lp-section-sub">
+            Six tools that cover the whole study loop â€” understanding, practising,
+            revising and proving to yourself that it stuck.
+          </p>
+        </div>
+
+        <div class="lp-features">
+          <article class="lp-feature reveal">
+            <div class="lp-feature-icon purple">âœ¦</div>
+            <h3>An AI tutor that explains</h3>
+            <p>Ask any concept from your syllabus and get a clear answer with examples, exam tips and a practice question.</p>
+            <div class="lp-feature-meta"><b>â—</b> English + Ø§Ø±Ø¯Ùˆ support</div>
+          </article>
+
+          <article class="lp-feature reveal d1">
+            <div class="lp-feature-icon blue">âœŽ</div>
+            <h3>Homework, step by step</h3>
+            <p>Type a question or upload a photo. See the working, the final answer and the reasoning behind each step.</p>
+            <div class="lp-feature-meta"><b>â—</b> Maths, DSA, OS, DBMS and more</div>
+          </article>
+
+          <article class="lp-feature reveal d2">
+            <div class="lp-feature-icon green">âœ“</div>
+            <h3>Timed mock tests</h3>
+            <p>Practise subject-wise MCQs under real time pressure, then review every mistake with a full explanation.</p>
+            <div class="lp-feature-meta"><b>â—</b> Instant scoring + review</div>
+          </article>
+
+          <article class="lp-feature reveal">
+            <div class="lp-feature-icon cyan">âŒ</div>
+            <h3>Learning paths</h3>
+            <p>Follow structured modules for your degree, from programming fundamentals to AI foundations and exam strategy.</p>
+            <div class="lp-feature-meta"><b>â—</b> Beginner â†’ advanced</div>
+          </article>
+
+          <article class="lp-feature reveal d1">
+            <div class="lp-feature-icon orange">â–¥</div>
+            <h3>Progress you can see</h3>
+            <p>Weekly activity, subject averages, streaks and study minutes â€” so you know exactly what is improving.</p>
+            <div class="lp-feature-meta"><b>â—</b> Subject-wise analytics</div>
+          </article>
+
+          <article class="lp-feature reveal d2">
+            <div class="lp-feature-icon pink">â—Ž</div>
+            <h3>Built around your programme</h3>
+            <p>Choose BSCS, BSAI, BSSE or BSDS and get content that matches the courses on your timetable.</p>
+            <div class="lp-feature-meta"><b>â—</b> Made for Pakistani degrees</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works ------------------------------------------------------ -->
+    <section class="lp-section tight" id="how">
+      <div class="lp-wrap">
+        <div class="lp-section-head reveal">
+          <span class="lp-tag">How it works</span>
+          <h2>Three steps to a better study session.</h2>
+          <p class="lp-section-sub">No setup, no complicated prompts. Open the app, ask a question, and keep moving.</p>
+        </div>
+
+        <div class="lp-steps">
+          <article class="lp-step reveal">
+            <div class="lp-step-num">01</div>
+            <h3>Create your free account</h3>
+            <p>Pick your programme and you are in. The free plan includes 10 tutor chats, unlimited homework help and mock tests.</p>
+          </article>
+          <article class="lp-step reveal d1">
+            <div class="lp-step-num">02</div>
+            <h3>Ask, solve and practise</h3>
+            <p>Chat with the tutor, work through a homework question, or start a timed mock test for the subject you are revising.</p>
+          </article>
+          <article class="lp-step reveal d2">
+            <div class="lp-step-num">03</div>
+            <h3>Watch your progress climb</h3>
+            <p>Your streak, scores and study minutes update automatically. The analytics page shows what to focus on next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programmes -------------------------------------------------------- -->
+    <section class="lp-section" id="subjects">
+      <div class="lp-wrap">
+        <div class="lp-section-head left reveal">
+          <span class="lp-tag">Made for your degree</span>
+          <h2>Pick the path that matches your timetable.</h2>
+          <p class="lp-section-sub">
+            Every path combines concept explanations, homework support and mock tests
+            for the subjects that show up in your degree.
+          </p>
+        </div>
+
+        <div class="lp-tracks">
+          <a class="lp-track reveal" href="/register">
+            <div class="lp-track-icon blue">âŒ˜</div>
+            <h3>BS Computer Science</h3>
+            <p>Programming, data structures, operating systems and databases.</p>
+            <div class="lp-chips"><span>DSA</span><span>OS</span><span>DBMS</span><span>OOP</span></div>
+            <span>Explore BSCS â†’</span>
+          </a>
+          <a class="lp-track reveal d1" href="/register">
+            <div class="lp-track-icon purple">âœ¦</div>
+            <h3>BS Artificial Intelligence</h3>
+            <p>Python, machine learning, neural networks and mathematical foundations.</p>
+            <div class="lp-chips"><span>ML</span><span>Python</span><span>Maths</span><span>AI</span></div>
+            <span>Explore BSAI â†’</span>
+          </a>
+          <a class="lp-track reveal d2" href="/register">
+            <div class="lp-track-icon green">â—‡</div>
+            <h3>BS Software Engineering</h3>
+            <p>SDLC, testing, web development and object-oriented design.</p>
+            <div class="lp-chips"><span>SDLC</span><span>Testing</span><span>Web</span><span>OOP</span></div>
+            <span>Explore BSSE â†’</span>
+          </a>
+          <a class="lp-track reveal d3" href="/register">
+            <div class="lp-track-icon orange">â–¥</div>
+            <h3>BS Data Science</h3>
+            <p>Statistics, SQL, Python analysis and data visualisation.</p>
+            <div class="lp-chips"><span>SQL</span><span>Stats</span><span>Python</span><span>Viz</span></div>
+            <span>Explore BSDS â†’</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tutor showcase ---------------------------------------------------- -->
+    <section class="lp-section tight">
+      <div class="lp-wrap lp-showcase">
+        <div class="reveal">
+          <span class="lp-tag">Your 24/7 study partner</span>
+          <h2>Stuck at 11pm?<br>Ask now.</h2>
+          <p class="lp-section-sub">
+            The tutor does not just give the answer. It explains the idea, shows the
+            working and gives you an exam tip you can actually use.
+          </p>
+
+          <div class="lp-check-list">
+            <div class="lp-check"><span>âœ“</span> Switch between English and Urdu whenever a concept feels confusing.</div>
+            <div class="lp-check"><span>âœ“</span> Ask follow-up questions and keep the whole conversation in one place.</div>
+            <div class="lp-check"><span>âœ“</span> Every answer is shaped for your programme and exam level.</div>
+          </div>
+
+          <div style="margin-top:24px;">
+            <a class="btn btn-primary" href="/tutor">Try the AI tutor <span aria-hidden="true">â†’</span></a>
+          </div>
+        </div>
+
+        <div class="lp-chat-card reveal d1">
+          <div class="lp-chat-head">
+            <div class="ico">âœ¦</div>
+            <div>
+              <strong>EduAI Tutor</strong>
+              <small><span class="dot"></span> Online Â· answers in seconds</small>
+            </div>
+            <span class="pill purple" style="margin-left:auto;">English</span>
+          </div>
+          <div class="lp-chat-body">
+            <div class="lp-bubble user">Explain Binary Search Tree like I have an exam tomorrow.</div>
+            <div class="lp-bubble">
+              A <strong>Binary Search Tree</strong> is a tree where every value in the left
+              subtree is smaller than the node, and every value on the right is larger.
+              <ul>
+                <li>Insert <code>40, 20, 60</code> â†’ 20 goes left of 40, 60 goes right.</li>
+                <li>Search skips half the tree each step, so it is <code>O(log n)</code> when balanced.</li>
+                <li>An <strong>in-order traversal</strong> always gives sorted output.</li>
+              </ul>
+              <div class="bubble-note">Exam tip: draw the tree, then write the in-order sequence â€” it is the fastest way to check your answer.</div>
+            </div>
+            <div class="lp-bubble" style="padding:9px 12px;">
+              <span class="lp-typing"><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <div class="lp-chat-input">
+            <span>Ask a follow-up questionâ€¦</span>
+            <span class="send">â†‘</span>
+          </div>
+          <div class="lp-float-card">
+            <small>STEP-BY-STEP</small>
+            <strong>No jumps, no missing marks</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mock test showcase ------------------------------------------------ -->
+    <section class="lp-section" id="practice">
+      <div class="lp-wrap">
+        <div class="lp-exam reveal">
+          <div>
+            <span class="lp-tag">Mock tests</span>
+            <h2>Practise under real exam pressure.</h2>
+            <p>
+              Choose a subject, start the timer and answer MCQs built around the
+              concepts Pakistani students are examined on. Every test ends with a
+              full review, not just a score.
+            </p>
+            <div class="lp-exam-points">
+              <div class="lp-check"><span>âœ“</span> Timed 5-question tests with instant scoring.</div>
+              <div class="lp-check"><span>âœ“</span> A clear explanation under every question you miss.</div>
+              <div class="lp-check"><span>âœ“</span> Subject-wise averages and best scores in analytics.</div>
+            </div>
+            <a class="btn btn-primary" href="/register">Take a free mock test <span aria-hidden="true">â†’</span></a>
+          </div>
+
+          <div class="lp-exam-panel">
+            <div class="lp-score-top">
+              <div class="lp-score-ring">
+                <div><strong>82%</strong><small>SCORE</small></div>
+              </div>
+              <div class="lp-score-copy">
+                <strong>Mathematics mock test</strong>
+                <p>4 of 5 correct Â· 4m 12s</p>
+                <span class="pill green">Above your average</span>
+              </div>
+            </div>
+            <div class="lp-score-row">
+              <div class="row-between"><strong>Algebra</strong><small>90%</small></div>
+              <div class="progress"><div class="progress-fill" style="width:90%"></div></div>
+            </div>
+            <div class="lp-score-row">
+              <div class="row-between"><strong>Calculus</strong><small>78%</small></div>
+              <div class="progress"><div class="progress-fill" style="width:78%"></div></div>
+            </div>
+            <div class="lp-score-row">
+              <div class="row-between"><strong>Trigonometry</strong><small>84%</small></div>
+              <div class="progress"><div class="progress-fill" style="width:84%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials ------------------------------------------------------ -->
+    <section class="lp-section tight">
+      <div class="lp-wrap">
+        <div class="lp-section-head reveal">
+          <span class="lp-tag">Student stories</span>
+          <h2>Built with students, for students.</h2>
+          <p class="lp-section-sub">A few notes from students who made EduAI part of their weekly routine.</p>
+        </div>
+
+        <div class="lp-testimonial-grid">
+          <article class="lp-testimonial reveal">
+            <div class="lp-stars">â˜…â˜…â˜…â˜…â˜…</div>
+            <blockquote>
+              â€œThe step-by-step homework solver is the reason I stopped dreading
+              Calculus. It shows the working instead of just throwing an answer at you.â€
+            </blockquote>
+            <div class="lp-person">
+              <span class="av" style="background:linear-gradient(135deg,#5e45d8,#8b5cff)">AK</span>
+              <div><strong>Ayesha Khan</strong><small>BSCS Â· FAST NUCES</small></div>
+            </div>
+          </article>
+
+          <article class="lp-testimonial reveal d1">
+            <div class="lp-stars">â˜…â˜…â˜…â˜…â˜…</div>
+            <blockquote>
+              â€œI ask in Urdu when a concept feels confusing, and it explains the
+              same idea a different way until it clicks. That alone is worth it.â€
+            </blockquote>
+            <div class="lp-person">
+              <span class="av" style="background:linear-gradient(135deg,#2f66c9,#4b82ff)">HM</span>
+              <div><strong>Hamza Ali</strong><small>BSAI Â· NUST</small></div>
+            </div>
+          </article>
+
+          <article class="lp-testimonial reveal d2">
+            <div class="lp-stars">â˜…â˜…â˜…â˜…â˜…</div>
+            <blockquote>
+              â€œThe timed tests and error review helped me raise my biology score by
+              18% in six weeks. The explanations are the best part.â€
+            </blockquote>
+            <div class="lp-person">
+              <span class="av" style="background:linear-gradient(135deg,#0e9c74,#12d18e)">FN</span>
+              <div><strong>Fatima Noor</strong><small>MDCAT aspirant Â· Lahore</small></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ --------------------------------------------------------------- -->
+    <section class="lp-section tight" id="faq">
+      <div class="lp-wrap">
+        <div class="lp-section-head reveal">
+          <span class="lp-tag">Questions</span>
+          <h2>A few things students ask before starting.</h2>
+        </div>
+
+        <div class="lp-faq reveal">
+          <details open>
+            <summary>Is EduAI really free to start?</summary>
+            <p>Yes. The free plan includes 10 AI tutor chats, unlimited homework solutions and unlimited mock tests. You can create an account with just your name, email and a password.</p>
+          </details>
+          <details>
+            <summary>Does the tutor work in Urdu?</summary>
+            <p>Yes. Every chat has an English / Urdu toggle. The tutor keeps its explanations in the language you choose, including the exam tips and practice questions.</p>
+          </details>
+          <details>
+            <summary>Which programmes and subjects are covered?</summary>
+            <p>The app is built around BSCS, BSAI, BSSE and BSDS. It covers programming fundamentals, data structures, operating systems, databases, web development, AI foundations, mathematics, physics, biology, English and exam strategy.</p>
+          </details>
+          <details>
+            <summary>Can I upload a photo of my homework?</summary>
+            <p>You can attach an image to a homework question. For the most accurate step-by-step solution, type the question exactly as it appears â€” especially for diagrams or equations.</p>
+          </details>
+          <details>
+            <summary>How is my study data stored?</summary>
+            <p>Your account and study activity are tied to your login and kept private to your account. The project runs with a local database out of the box and can be connected to Firebase Firestore for cloud storage.</p>
+          </details>
+          <details>
+            <summary>Does this replace my teacher?</summary>
+            <p>No. EduAI is a study partner for the moments between classes â€” clarifying a concept, checking homework working, and practising under exam conditions. Your teacher and textbook still lead the way.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA --------------------------------------------------------- -->
+    <section class="lp-section tight">
+      <div class="lp-wrap">
+        <div class="lp-cta reveal">
+          <span class="lp-badge"><span class="dot"></span> Free forever plan</span>
+          <h2>Your next study session starts here.</h2>
+          <p>
+            Join thousands of Pakistani students who use EduAI to understand faster,
+            practise smarter and walk into exams with a little more confidence.
+          </p>
+          <div class="row">
+            <a class="btn btn-primary btn-lg" href="/register">Create your free account <span aria-hidden="true">â†’</span></a>
+            <a class="btn btn-outline btn-lg" href="/login">I already have an account</a>
+          </div>
+          <div class="lp-cta-note">No credit card Â· 10 free tutor chats Â· Your progress is saved automatically</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lp-footer">
+    <div class="lp-wrap">
+      <div class="lp-footer-grid">
+        <div>
+          <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+                <path d="M4 6c2.7-1 5.3-.9 8 .3 2.7-1.2 5.3-1.3 8-.3v12c-2.7-1-5.3-.9-8 .3-2.7-1.2-5.3-1.3-8-.3V6Z"/>
+                <path d="M12 6.3v12"/>
+              </svg>
+            </span>
+            <span><span class="brand-name">EduAI</span><span class="brand-tag">Pakistan</span></span>
+          </a>
+          <p>An AI study partner for Pakistani university students. Understand faster, practise smarter, and keep your streak alive.</p>
+        </div>
+
+        <div>
+          <h4>Product</h4>
+          <div class="lp-footer-links">
+            <a href="/tutor">AI Tutor</a>
+            <a href="/homework">Homework Assistant</a>
+            <a href="/learning">Learning Path</a>
+            <a href="/exam">Mock Tests</a>
+            <a href="/analytics">Analytics</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Programmes</h4>
+          <div class="lp-footer-links">
+            <a href="/register">BS Computer Science</a>
+            <a href="/register">BS Artificial Intelligence</a>
+            <a href="/register">BS Software Engineering</a>
+            <a href="/register">BS Data Science</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Account</h4>
+          <div class="lp-footer-links">
+            <a href="/login">Sign in</a>
+            <a href="/register">Create account</a>
+            <a href="#faq">FAQ</a>
+            <a href="#features">Features</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="lp-footer-bottom">
+        <span>Â© <span id="footerYear">2026</span> EduAI Pakistan. Built as a student project.</span>
+        <div class="row">
+          <span>Made in Pakistan ðŸ‡µðŸ‡°</span>
+          <span>English + Ø§Ø±Ø¯Ùˆ</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-root" id="toastRoot"></div>
+
+  <script src="/js/api.js" defer></script>
+  <script src="/js/ui.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>
+

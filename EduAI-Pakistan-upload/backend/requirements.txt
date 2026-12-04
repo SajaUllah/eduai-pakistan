@@ -1,0 +1,8 @@
+# EduAI Pakistan uses only the Python standard library.
+#
+# You do NOT need to install anything to run the project locally.
+# Firebase Firestore support is implemented directly against the REST API
+# using a service-account JSON file, so firebase-admin is not required.
+#
+# Optional development tools:
+#   pytest   (only if you want to extend the test suite)

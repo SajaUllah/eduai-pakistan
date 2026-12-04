@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a16">
+  <title>Create your account â€” EduAI Pakistan</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-glow one"></div>
+    <div class="auth-glow two"></div>
+
+    <div class="auth-shell">
+      <aside class="auth-aside">
+        <div>
+          <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+                <path d="M4 6c2.7-1 5.3-.9 8 .3 2.7-1.2 5.3-1.3 8-.3v12c-2.7-1-5.3-.9-8 .3-2.7-1.2-5.3-1.3-8-.3V6Z"/>
+                <path d="M12 6.3v12"/>
+              </svg>
+            </span>
+            <span><span class="brand-name">EduAI</span><span class="brand-tag">Pakistan</span></span>
+          </a>
+
+          <h2>Your first study session is 60 seconds away.</h2>
+          <p>Pick your programme, create a free account, and get an AI tutor that knows the courses on your timetable.</p>
+
+          <div class="auth-points">
+            <div class="auth-point"><span>âœ“</span> 10 free tutor chats, no credit card needed.</div>
+            <div class="auth-point"><span>âœ“</span> Unlimited homework help and step-by-step working.</div>
+            <div class="auth-point"><span>âœ“</span> Timed mock tests with instant scoring and review.</div>
+          </div>
+        </div>
+
+        <div class="auth-quote">
+          <strong>â€œI ask in Urdu when a concept feels confusing. It keeps explaining until it clicks.â€</strong><br>
+          Hamza A. Â· BSAI, NUST
+        </div>
+      </aside>
+
+      <section class="auth-card">
+        <a class="brand mobile-brand" href="/">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M4 6c2.7-1 5.3-.9 8 .3 2.7-1.2 5.3-1.3 8-.3v12c-2.7-1-5.3-.9-8 .3-2.7-1.2-5.3-1.3-8-.3V6Z"/>
+              <path d="M12 6.3v12"/>
+            </svg>
+          </span>
+          <span><span class="brand-name">EduAI</span><span class="brand-tag">Pakistan</span></span>
+        </a>
+
+        <h1 class="auth-title">Create your account</h1>
+        <p class="auth-sub">Pick your programme and start learning free.</p>
+
+        <form class="auth-form" id="registerForm" novalidate>
+          <div class="form-error" id="formError" role="alert"></div>
+
+          <div class="field">
+            <label for="name">Full name</label>
+            <input class="input" id="name" name="name" type="text" autocomplete="name"
+                   placeholder="e.g. Saja Ullah" maxlength="80" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email"
+                   placeholder="you@example.com" required>
+          </div>
+
+          <div class="field">
+            <span class="field-label">What are you preparing for?</span>
+            <div class="programme-grid" id="programmeGrid" role="group" aria-label="Programme">
+              <button class="programme active" type="button" data-programme="BSCS" aria-pressed="true">BSCS</button>
+              <button class="programme" type="button" data-programme="BSAI" aria-pressed="false">BSAI</button>
+              <button class="programme" type="button" data-programme="BSSE" aria-pressed="false">BSSE</button>
+              <button class="programme" type="button" data-programme="BSDS" aria-pressed="false">BSDS</button>
+            </div>
+            <input type="hidden" id="preparingFor" name="preparing_for" value="BSCS">
+            <span class="hint" id="programmeHint">BS Computer Science â€” programming, DSA, OS and databases.</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="password">Password</label>
+              <div class="password-wrap">
+                <input class="input" id="password" name="password" type="password"
+                       autocomplete="new-password" placeholder="At least 8 characters" required>
+                <button class="toggle-eye" type="button" data-toggle-password aria-label="Show password">ðŸ‘</button>
+              </div>
+              <div class="pw-strength" aria-hidden="true">
+                <div class="bars"><i id="bar1"></i><i id="bar2"></i><i id="bar3"></i></div>
+                <small id="strengthLabel">Min. 8 characters</small>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="confirm">Confirm password</label>
+              <div class="password-wrap">
+                <input class="input" id="confirm" name="confirm" type="password"
+                       autocomplete="new-password" placeholder="Repeat your password" required>
+                <button class="toggle-eye" type="button" data-toggle-password aria-label="Show password">ðŸ‘</button>
+              </div>
+            </div>
+          </div>
+
+          <label class="check" style="font-size:12px;color:var(--muted);">
+            <input type="checkbox" id="terms" required>
+            <span>I agree to use EduAI as a study aid and keep my account details private.</span>
+          </label>
+
+          <button class="btn btn-primary btn-lg btn-block" id="registerBtn" type="submit">Create free account</button>
+        </form>
+
+        <p class="auth-foot">Already have an account? <a class="auth-link" href="/login">Sign in</a></p>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast-root" id="toastRoot"></div>
+
+  <script src="/js/api.js" defer></script>
+  <script src="/js/ui.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+  <script src="/js/register.js" defer></script>
+</body>
+</html>
+

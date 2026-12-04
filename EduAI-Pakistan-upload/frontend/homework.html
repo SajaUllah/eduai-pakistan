@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a16">
+  <title>Homework Assistant â€” EduAI Pakistan</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="homework">
+  <div class="shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="app-main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="page">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">Step-by-step help</div>
+            <h1 class="page-title">Homework Assistant</h1>
+            <p class="page-sub">Type your question â€” or upload a photo â€” and get the full working, not just the final answer.</p>
+          </div>
+          <div class="head-actions">
+            <a class="btn btn-outline" href="/tutor">âœ¦ Ask the tutor</a>
+            <a class="btn btn-primary" href="/exam">Take a mock test</a>
+          </div>
+        </div>
+
+        <div class="homework-grid">
+          <div class="stack">
+            <section class="panel hw-form">
+              <div class="panel-head" style="padding:0 0 15px;">
+                <div>
+                  <h2 class="panel-title">What do you need solved?</h2>
+                  <p class="panel-sub">Include the exact numbers or the full question text.</p>
+                </div>
+                <span class="pill green">Unlimited</span>
+              </div>
+
+              <form id="homeworkForm" autocomplete="off">
+                <div class="field">
+                  <label for="subject">Subject</label>
+                  <select class="select" id="subject">
+                    <option>Mathematics</option>
+                    <option>Data Structures</option>
+                    <option>Operating System</option>
+                    <option>Web Development</option>
+                    <option>Theory of Automata</option>
+                    <option>COAL</option>
+                    <option>Physics</option>
+                    <option>Biology</option>
+                    <option>English</option>
+                    <option>General</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="question">Your question</label>
+                  <textarea class="textarea" id="question" maxlength="3000" rows="6"
+                    placeholder="Paste the question here, for example: Solve xÂ² - 5x + 6 = 0"></textarea>
+                  <div class="row-between">
+                    <span class="hint">Tip: write â€œsolveâ€, â€œproveâ€ or â€œexplainâ€ so the answer matches your task.</span>
+                    <span class="hint" id="questionCount">0 / 3000</span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <span class="field-label">Or upload a photo <span class="muted">(optional)</span></span>
+                  <div class="upload-preview" id="uploadPreview">
+                    <img id="previewImage" alt="Homework question preview">
+                    <div>
+                      <strong id="previewName">Question image</strong>
+                      <small id="previewSize"></small>
+                    </div>
+                    <button type="button" id="removeImage" aria-label="Remove uploaded image" title="Remove image">âœ•</button>
+                  </div>
+                  <label class="upload-box" id="uploadBox">
+                    <input type="file" id="imageInput" accept="image/png,image/jpeg,image/webp,image/gif">
+                    <span class="upload-icon">â†¥</span>
+                    <strong>Drop an image or click to browse</strong>
+                    <small>PNG, JPG, WEBP or GIF Â· max 4 MB</small>
+                  </label>
+                </div>
+
+                <div class="row" style="margin-top:4px;">
+                  <button class="btn btn-primary" id="solveBtn" type="submit">Solve step by step</button>
+                  <button class="btn btn-outline" id="clearBtn" type="button">Clear</button>
+                </div>
+                <p class="hint" style="margin-top:12px;">For a photo, the most accurate result comes when you also type the question text.</p>
+              </form>
+            </section>
+
+            <section class="panel recent-block" style="margin-top:0;">
+              <div class="panel-head">
+                <div>
+                  <h2 class="panel-title">Recent solutions</h2>
+                  <p class="panel-sub">Reopen any question you solved before</p>
+                </div>
+                <span class="pill" id="historyCount">0</span>
+              </div>
+              <div class="panel-body">
+                <div class="recent-list" id="recentList"></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel solution-panel" id="solutionPanel">
+            <div class="solution-head">
+              <div>
+                <h2>Worked solution</h2>
+                <p class="panel-sub" id="solutionSub">Your answer will appear here</p>
+              </div>
+              <span class="pill purple" id="solutionBadge">EduAI</span>
+            </div>
+            <div class="solution-body" id="solutionBody">
+              <div class="solution-placeholder">
+                <div class="upload-icon">âœŽ</div>
+                <h3>Ready when you are</h3>
+                <p>Submit a question to see the method, the final answer and an exam tip.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-root" id="toastRoot"></div>
+
+  <script src="/js/api.js" defer></script>
+  <script src="/js/ui.js" defer></script>
+  <script src="/js/shell.js" defer></script>
+  <script src="/js/homework.js" defer></script>
+</body>
+</html>
+
