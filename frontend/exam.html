@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a16">
+  <title>Mock Tests — EduAI Pakistan</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="exam">
+  <div class="shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="app-main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="page">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">Timed practice</div>
+            <h1 class="page-title" id="examTitle">Mock Tests</h1>
+            <p class="page-sub" id="examSub">Five questions, ten minutes, and a full review so you learn from every mistake.</p>
+          </div>
+          <div class="head-actions" id="examHeadActions">
+            <a class="btn btn-outline" href="/analytics">▥ View analytics</a>
+            <a class="btn btn-primary" href="/tutor">✦ Ask the tutor</a>
+          </div>
+        </div>
+
+        <section id="examIntro">
+          <div class="metric-grid">
+            <div class="metric">
+              <small>Questions per test</small>
+              <strong>5</strong>
+              <span>Chapter-level practice</span>
+            </div>
+            <div class="metric">
+              <small>Time limit</small>
+              <strong>10 min</strong>
+              <span>Real exam pacing</span>
+            </div>
+            <div class="metric">
+              <small>Your average</small>
+              <strong id="introAverage">0%</strong>
+              <span>Across your attempts</span>
+            </div>
+            <div class="metric">
+              <small>Tests taken</small>
+              <strong id="introAttempts">0</strong>
+              <span id="introAttemptsNote">Unlimited practice</span>
+            </div>
+          </div>
+
+          <div class="panel" style="padding:18px; margin-bottom:14px;">
+            <div class="row-between" style="margin-bottom:4px;">
+              <div>
+                <h2 class="panel-title">Choose a subject</h2>
+                <p class="panel-sub">A new set of questions is picked each time you start.</p>
+              </div>
+              <span class="pill green">Free · unlimited</span>
+            </div>
+            <div class="subject-grid" id="subjectGrid" style="margin-top:14px;" aria-live="polite"></div>
+          </div>
+
+          <div class="insight-card">
+            <h3>How to use mock tests well</h3>
+            <p>Answer without notes, submit before the timer ends, then read the explanation for every question — including the ones you got right. That review is where most of the learning happens.</p>
+            <a class="btn btn-outline btn-sm" href="/learning">Open a study module</a>
+          </div>
+        </section>
+
+        <section id="quizView" class="hidden">
+          <div class="quiz-layout">
+            <div class="panel">
+              <div class="quiz-head">
+                <div>
+                  <h2 id="quizTitle">Mock test</h2>
+                  <p id="quizMeta">Question 1 of 5</p>
+                </div>
+                <div class="row" style="gap:8px;">
+                  <span class="timer" id="timer">⏱ 10:00</span>
+                  <button class="btn btn-ghost btn-sm" id="quitBtn" type="button">Quit</button>
+                </div>
+              </div>
+              <div class="question-card">
+                <div class="question-index" id="questionIndex">Question 1</div>
+                <h2 class="question-text" id="questionText"></h2>
+                <div class="options" id="options"></div>
+                <div class="quiz-actions">
+                  <button class="btn btn-outline" id="prevBtn" type="button">← Previous</button>
+                  <button class="btn btn-primary" id="nextBtn" type="button">Next →</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="panel quiz-side">
+              <h3>Question navigator</h3>
+              <div class="question-dots" id="questionDots"></div>
+              <div class="row-between" style="margin-bottom:6px;">
+                <span class="hint">Answered</span>
+                <strong id="answeredCount" style="font-size:11px;">0 / 5</strong>
+              </div>
+              <div class="progress" style="margin-bottom:14px;"><div class="progress-fill" id="quizProgress" style="width:0%"></div></div>
+              <button class="btn btn-primary btn-block" id="submitBtn" type="button">Submit test</button>
+              <p class="hint" style="margin-top:10px;">You can submit early. Unanswered questions are marked wrong.</p>
+            </aside>
+          </div>
+        </section>
+
+        <section id="resultView" class="hidden"></section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-root" id="toastRoot"></div>
+
+  <script src="/js/api.js" defer></script>
+  <script src="/js/ui.js" defer></script>
+  <script src="/js/shell.js" defer></script>
+  <script src="/js/exam.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a16">
+  <title>Dashboard — EduAI Pakistan</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="dashboard">
+  <div class="shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="app-main">
+      <header class="topbar" id="topbar"></header>
+
+      <main class="page">
+        <div class="page-head">
+          <div>
+            <div class="eyebrow">Student dashboard</div>
+            <h1 class="page-title" id="greeting">Good evening, Student</h1>
+            <p class="page-sub" id="dashboardSub">Loading your study overview…</p>
+          </div>
+          <div class="head-actions">
+            <a class="btn btn-outline" href="/homework">✎ Homework help</a>
+            <a class="btn btn-primary" href="/tutor">✦ Start a chat</a>
+          </div>
+        </div>
+
+        <div class="stat-grid">
+          <article class="stat-card">
+            <div class="stat-top">
+              <span class="stat-icon orange">🔥</span>
+              <span class="pill orange" id="streakPillSmall">Streak</span>
+            </div>
+            <div class="stat-label">Study streak</div>
+            <div class="stat-value"><span id="statStreak">—</span> <small>days</small></div>
+            <div class="stat-trend" id="streakTrend">Keep it alive today</div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span class="stat-icon purple">✓</span>
+              <span class="pill purple">Average</span>
+            </div>
+            <div class="stat-label">Mock-test score</div>
+            <div class="stat-value"><span id="statAvg">—</span><small>%</small></div>
+            <div class="stat-trend up" id="avgTrend">Across your mock tests</div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span class="stat-icon blue">✦</span>
+              <span class="pill blue">Tutor</span>
+            </div>
+            <div class="stat-label">Questions asked</div>
+            <div class="stat-value"><span id="statQuestions">—</span></div>
+            <div class="stat-trend" id="questionsTrend">Keep the curiosity going</div>
+          </article>
+
+          <article class="stat-card">
+            <div class="stat-top">
+              <span class="stat-icon green">⌁</span>
+              <span class="pill green" id="planPill">Free</span>
+            </div>
+            <div class="stat-label">Tutor sessions left</div>
+            <div class="stat-value"><span id="statSessions">—</span> <small id="sessionsLimit">/ 10</small></div>
+            <div class="stat-trend" id="sessionsTrend">On your free plan</div>
+          </article>
+        </div>
+
+        <div class="dash-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2 class="panel-title">Weekly activity</h2>
+                <p class="panel-sub">Everything you completed in the last seven days</p>
+              </div>
+              <span class="pill">Last 7 days</span>
+            </div>
+            <div class="panel-body">
+              <div class="chart-wrap">
+                <div class="chart-bars" id="weeklyChart" aria-label="Weekly study activity chart"></div>
+                <div class="chart-summary">
+                  <div><strong id="weekTotal">—</strong><span>ACTIVITIES</span></div>
+                  <div><strong id="weekBest">—</strong><span>BEST DAY</span></div>
+                  <div><strong id="weekAverage">—</strong><span>PER DAY</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2 class="panel-title">Today’s plan</h2>
+                <p class="panel-sub" id="todayDate">Your tasks for today</p>
+              </div>
+              <span class="pill" id="taskProgress">0 / 0</span>
+            </div>
+            <div class="panel-body">
+              <div class="tasks" id="taskList"></div>
+              <form class="task-form" id="taskForm" autocomplete="off">
+                <input class="input" id="taskInput" type="text" maxlength="120"
+                       placeholder="Add a task for today…" aria-label="New task">
+                <button class="btn btn-primary btn-sm" id="taskAddBtn" type="submit">Add</button>
+              </form>
+            </div>
+          </section>
+        </div>
+
+        <div class="dash-grid dash-grid-2">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2 class="panel-title">Recent chats</h2>
+                <p class="panel-sub">Pick up any tutor conversation</p>
+              </div>
+              <a class="pill blue" href="/tutor">Open tutor →</a>
+            </div>
+            <div class="panel-body">
+              <div class="mini-list" id="recentChats"></div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2 class="panel-title">Learning path</h2>
+                <p class="panel-sub">Your next module is waiting</p>
+              </div>
+              <a class="pill purple" href="/learning">View path →</a>
+            </div>
+            <div class="panel-body">
+              <div class="learning-mini" id="learningMini">
+                <div class="row-between">
+                  <strong id="nextModuleTitle">Loading…</strong>
+                  <small id="nextModuleMeta">—</small>
+                </div>
+                <div class="progress"><div class="progress-fill" id="learningProgress" style="width:0%"></div></div>
+                <p id="nextModuleDesc">Loading your learning progress…</p>
+                <div class="row-between" style="margin-top:12px;">
+                  <small id="learningFraction" class="muted">—</small>
+                  <a class="btn btn-outline btn-sm" id="continueLearning" href="/learning">Continue</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="quick-grid section-gap">
+          <a class="quick-card" href="/tutor">
+            <span class="stat-icon purple">✦</span>
+            <strong>Ask the AI tutor</strong>
+            <span>Explain a concept or work through a past-paper question.</span>
+          </a>
+          <a class="quick-card" href="/homework">
+            <span class="stat-icon blue">✎</span>
+            <strong>Solve homework</strong>
+            <span>Get the full working, not just the final answer.</span>
+          </a>
+          <a class="quick-card" href="/exam">
+            <span class="stat-icon green">✓</span>
+            <strong>Take a mock test</strong>
+            <span>Five timed questions with a full review at the end.</span>
+          </a>
+          <a class="quick-card" href="/analytics">
+            <span class="stat-icon orange">▥</span>
+            <strong>Check analytics</strong>
+            <span>See your strongest subjects and where to focus next.</span>
+          </a>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-root" id="toastRoot"></div>
+
+  <script src="/js/api.js" defer></script>
+  <script src="/js/ui.js" defer></script>
+  <script src="/js/shell.js" defer></script>
+  <script src="/js/dashboard.js" defer></script>
+</body>
+</html>
