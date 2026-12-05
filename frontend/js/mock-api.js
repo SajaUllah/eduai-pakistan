@@ -1,7 +1,7 @@
 /* Static demo fallback for GitHub Pages (no Python backend).
    Stores demo state in localStorage. Payload shapes match the Python backend. */
 (function () {
-  const KEY = "eduai_demo_v1";
+  const KEY = "eduai_demo_v2";
   const now = () => new Date().toISOString();
   const uid = (p) => p + "_" + Math.random().toString(36).slice(2, 10);
   const today = () => new Date().toISOString().slice(0, 10);
