@@ -47,7 +47,15 @@
   }
 
   function load() {
-    try { const raw = localStorage.getItem(KEY); if (raw) return JSON.parse(raw); } catch (_) {}
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (raw) {
+        const s = JSON.parse(raw);
+        if (s.user && s.user.name === "Ahmed Khan") s.user.name = "Saja Ullah";
+        if (Array.isArray(s.users)) s.users.forEach(u => { if (u.name === "Ahmed Khan") u.name = "Saja Ullah"; });
+        return s;
+      }
+    } catch (_) {}
     const s = seed(); save(s); return s;
   }
   function save(s) { localStorage.setItem(KEY, JSON.stringify(s)); }
