@@ -25,10 +25,14 @@ const API = (() => {
       for (const [k, v] of body.entries()) obj[k] = typeof v === "string" ? v : (v && v.name ? `[image:${v.name}]` : "[file]");
       body = obj;
     }
-    return await window.MockAPI.handle(method, path, body);
+    const apiPath = path.charAt(0) === "/" ? path : "/" + path;
+    return await window.MockAPI.handle(method, apiPath, body);
   }
 
   async function request(path, options = {}) {
+    if (window.MockAPI && window.location.hostname.endsWith(".github.io")) {
+      return await mockRequest(path, options);
+    }
     const { method = "GET", body, headers = {}, signal } = options;
     const init = {
       method,
@@ -98,43 +102,43 @@ const API = (() => {
     patch,
     delete: del,
 
-    health: () => get("/api/health"),
+    health: () => get("api/health"),
 
-    session: () => get("/api/auth/session"),
-    me: () => get("/api/auth/me"),
-    login: (email, password) => post("/api/auth/login", { email, password }),
-    register: (payload) => post("/api/auth/register", payload),
-    logout: () => post("/api/auth/logout"),
-    updateProfile: (payload) => patch("/api/auth/me", payload),
-    changePassword: (payload) => post("/api/auth/password", payload),
+    session: () => get("api/auth/session"),
+    me: () => get("api/auth/me"),
+    login: (email, password) => post("api/auth/login", { email, password }),
+    register: (payload) => post("api/auth/register", payload),
+    logout: () => post("api/auth/logout"),
+    updateProfile: (payload) => patch("api/auth/me", payload),
+    changePassword: (payload) => post("api/auth/password", payload),
 
-    dashboard: () => get("/api/dashboard"),
-    analytics: () => get("/api/analytics"),
+    dashboard: () => get("api/dashboard"),
+    analytics: () => get("api/analytics"),
 
-    chats: () => get("/api/chats"),
-    createChat: (payload = {}) => post("/api/chats", payload),
-    chat: (id) => get(`/api/chats/${encodeURIComponent(id)}`),
-    updateChat: (id, payload) => patch(`/api/chats/${encodeURIComponent(id)}`, payload),
-    deleteChat: (id) => del(`/api/chats/${encodeURIComponent(id)}`),
-    sendMessage: (id, payload) => post(`/api/chats/${encodeURIComponent(id)}/messages`, payload),
+    chats: () => get("api/chats"),
+    createChat: (payload = {}) => post("api/chats", payload),
+    chat: (id) => get(`api/chats/${encodeURIComponent(id)}`),
+    updateChat: (id, payload) => patch(`api/chats/${encodeURIComponent(id)}`, payload),
+    deleteChat: (id) => del(`api/chats/${encodeURIComponent(id)}`),
+    sendMessage: (id, payload) => post(`api/chats/${encodeURIComponent(id)}/messages`, payload),
 
-    homework: () => get("/api/homework"),
-    solveHomework: (payload) => post("/api/homework/solve", payload),
-    homeworkItem: (id) => get(`/api/homework/${encodeURIComponent(id)}`),
+    homework: () => get("api/homework"),
+    solveHomework: (payload) => post("api/homework/solve", payload),
+    homeworkItem: (id) => get(`api/homework/${encodeURIComponent(id)}`),
 
-    tasks: (date) => get(`/api/tasks?date=${encodeURIComponent(date)}`),
-    createTask: (payload) => post("/api/tasks", payload),
-    updateTask: (id, payload) => patch(`/api/tasks/${encodeURIComponent(id)}`, payload),
-    deleteTask: (id) => del(`/api/tasks/${encodeURIComponent(id)}`),
+    tasks: (date) => get(`api/tasks?date=${encodeURIComponent(date)}`),
+    createTask: (payload) => post("api/tasks", payload),
+    updateTask: (id, payload) => patch(`api/tasks/${encodeURIComponent(id)}`, payload),
+    deleteTask: (id) => del(`api/tasks/${encodeURIComponent(id)}`),
 
-    learning: () => get("/api/learning"),
+    learning: () => get("api/learning"),
     completeModule: (id, completed = true) =>
-      post(`/api/learning/${encodeURIComponent(id)}/complete`, { completed }),
+      post(`api/learning/${encodeURIComponent(id)}/complete`, { completed }),
 
-    examSubjects: () => get("/api/exam/subjects"),
+    examSubjects: () => get("api/exam/subjects"),
     examQuestions: (subject, count = 5) =>
-      get(`/api/exam/questions?subject=${encodeURIComponent(subject)}&count=${count}`),
-    submitExam: (payload) => post("/api/exam/submit", payload),
+      get(`api/exam/questions?subject=${encodeURIComponent(subject)}&count=${count}`),
+    submitExam: (payload) => post("api/exam/submit", payload),
   };
 })();
 

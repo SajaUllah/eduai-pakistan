@@ -8,7 +8,7 @@
   const clone = (x) => JSON.parse(JSON.stringify(x));
 
   const DEMO_USER = {
-    id: "u_demo", name: "Ahmed Khan", email: "demo@eduai.pk",
+    id: "u_demo", name: "Saja Ullah", email: "demo@eduai.pk",
     university: "NUST", degree: "BS Computer Science", semester: "5th Semester",
     plan: "free", created_at: "2026-01-10T10:00:00Z"
   };

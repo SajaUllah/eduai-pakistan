@@ -200,7 +200,7 @@
     $("#nextModuleMeta").textContent = `${next.hours}h · ${next.level}`;
     $("#nextModuleDesc").textContent = next.description;
     $("#continueLearning").textContent = "Continue";
-    $("#continueLearning").href = `/learning#module-${next.id}`;
+    $("#continueLearning").href = `learning.html#module-${next.id}`;
   } else {
     $("#nextModuleTitle").textContent = "Learning path complete";
     $("#nextModuleMeta").textContent = `${learning.total}/${learning.total}`;

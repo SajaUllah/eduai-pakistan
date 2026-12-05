@@ -108,7 +108,7 @@ const Shell = (() => {
             <a class="btn btn-primary btn-block btn-sm" id="sideCta" href="/tutor">New tutor chat</a>
           </div>
           <div class="side-user">
-            <div class="avatar" id="sideAvatar">ED</div>
+            <div class="avatar" id="sideAvatar">SU</div>
             <div class="user-meta">
               <strong id="sideName">Student</strong>
               <small id="sideEmail">…</small>
@@ -130,7 +130,7 @@ const Shell = (() => {
         </div>
         <div class="topbar-actions">
           <span class="streak-pill" id="streakPill" title="Your current study streak">🔥 <span id="streakValue">0</span>-day streak</span>
-          <a class="topbar-avatar" id="topbarAvatar" href="/dashboard" title="Your profile" aria-label="Open dashboard">ED</a>
+          <a class="topbar-avatar" id="topbarAvatar" href="/dashboard" title="Your profile" aria-label="Open dashboard">SU</a>
         </div>`;
     }
 
@@ -247,7 +247,7 @@ const Shell = (() => {
     } catch (error) {
       if (error.status === 401) {
         const next = encodeURIComponent(window.location.pathname + window.location.search);
-        window.location.replace(`/login?next=${next}`);
+        window.location.replace(`login.html?next=${next}`);
         return new Promise(() => {});
       }
       UI.toast(error.message || "Could not load your account.", "error", 6000);
