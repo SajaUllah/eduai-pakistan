@@ -4,6 +4,11 @@ EduAI Pakistan is a study companion for Pakistani university and entry-test stud
 
 The project runs completely on your machine with **no paid services required**. The default setup uses the built-in local tutor and a SQLite database. Firebase Firestore and optional OpenAI/Gemini keys can be enabled later without changing the frontend.
 
+### Live demo (no setup needed)
+
+Open **<https://sajaullah.github.io/eduai-pakistan/>** in any browser. It runs a static demo version (with local browser storage) so the full UI can be explored without Python. Sign in with demo@eduai.pk / demo12345, or register a new account.
+
+
 ---
 
 ## Quick start
