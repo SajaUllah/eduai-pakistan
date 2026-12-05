@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#070a16">
-  <title>Dashboard â€” EduAI Pakistan</title>
+  <title>Dashboard — EduAI Pakistan</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/app.css">
 </head>
@@ -21,52 +21,52 @@
           <div>
             <div class="eyebrow">Student dashboard</div>
             <h1 class="page-title" id="greeting">Good evening, Student</h1>
-            <p class="page-sub" id="dashboardSub">Loading your study overviewâ€¦</p>
+            <p class="page-sub" id="dashboardSub">Loading your study overview…</p>
           </div>
           <div class="head-actions">
-            <a class="btn btn-outline" href="homework.html">âœŽ Homework help</a>
-            <a class="btn btn-primary" href="tutor.html">âœ¦ Start a chat</a>
+            <a class="btn btn-outline" href="homework.html">✎ Homework help</a>
+            <a class="btn btn-primary" href="tutor.html">✦ Start a chat</a>
           </div>
         </div>
 
         <div class="stat-grid">
           <article class="stat-card">
             <div class="stat-top">
-              <span class="stat-icon orange">ðŸ”¥</span>
+              <span class="stat-icon orange">🔥</span>
               <span class="pill orange" id="streakPillSmall">Streak</span>
             </div>
             <div class="stat-label">Study streak</div>
-            <div class="stat-value"><span id="statStreak">â€”</span> <small>days</small></div>
+            <div class="stat-value"><span id="statStreak">—</span> <small>days</small></div>
             <div class="stat-trend" id="streakTrend">Keep it alive today</div>
           </article>
 
           <article class="stat-card">
             <div class="stat-top">
-              <span class="stat-icon purple">âœ“</span>
+              <span class="stat-icon purple">✓</span>
               <span class="pill purple">Average</span>
             </div>
             <div class="stat-label">Mock-test score</div>
-            <div class="stat-value"><span id="statAvg">â€”</span><small>%</small></div>
+            <div class="stat-value"><span id="statAvg">—</span><small>%</small></div>
             <div class="stat-trend up" id="avgTrend">Across your mock tests</div>
           </article>
 
           <article class="stat-card">
             <div class="stat-top">
-              <span class="stat-icon blue">âœ¦</span>
+              <span class="stat-icon blue">✦</span>
               <span class="pill blue">Tutor</span>
             </div>
             <div class="stat-label">Questions asked</div>
-            <div class="stat-value"><span id="statQuestions">â€”</span></div>
+            <div class="stat-value"><span id="statQuestions">—</span></div>
             <div class="stat-trend" id="questionsTrend">Keep the curiosity going</div>
           </article>
 
           <article class="stat-card">
             <div class="stat-top">
-              <span class="stat-icon green">âŒ</span>
+              <span class="stat-icon green">⌁</span>
               <span class="pill green" id="planPill">Free</span>
             </div>
             <div class="stat-label">Tutor sessions left</div>
-            <div class="stat-value"><span id="statSessions">â€”</span> <small id="sessionsLimit">/ 10</small></div>
+            <div class="stat-value"><span id="statSessions">—</span> <small id="sessionsLimit">/ 10</small></div>
             <div class="stat-trend" id="sessionsTrend">On your free plan</div>
           </article>
         </div>
@@ -84,9 +84,9 @@
               <div class="chart-wrap">
                 <div class="chart-bars" id="weeklyChart" aria-label="Weekly study activity chart"></div>
                 <div class="chart-summary">
-                  <div><strong id="weekTotal">â€”</strong><span>ACTIVITIES</span></div>
-                  <div><strong id="weekBest">â€”</strong><span>BEST DAY</span></div>
-                  <div><strong id="weekAverage">â€”</strong><span>PER DAY</span></div>
+                  <div><strong id="weekTotal">—</strong><span>ACTIVITIES</span></div>
+                  <div><strong id="weekBest">—</strong><span>BEST DAY</span></div>
+                  <div><strong id="weekAverage">—</strong><span>PER DAY</span></div>
                 </div>
               </div>
             </div>
@@ -95,7 +95,7 @@
           <section class="panel">
             <div class="panel-head">
               <div>
-                <h2 class="panel-title">Todayâ€™s plan</h2>
+                <h2 class="panel-title">Today’s plan</h2>
                 <p class="panel-sub" id="todayDate">Your tasks for today</p>
               </div>
               <span class="pill" id="taskProgress">0 / 0</span>
@@ -104,7 +104,7 @@
               <div class="tasks" id="taskList"></div>
               <form class="task-form" id="taskForm" autocomplete="off">
                 <input class="input" id="taskInput" type="text" maxlength="120"
-                       placeholder="Add a task for todayâ€¦" aria-label="New task">
+                       placeholder="Add a task for today…" aria-label="New task">
                 <button class="btn btn-primary btn-sm" id="taskAddBtn" type="submit">Add</button>
               </form>
             </div>
@@ -118,7 +118,7 @@
                 <h2 class="panel-title">Recent chats</h2>
                 <p class="panel-sub">Pick up any tutor conversation</p>
               </div>
-              <a class="pill blue" href="tutor.html">Open tutor â†’</a>
+              <a class="pill blue" href="tutor.html">Open tutor →</a>
             </div>
             <div class="panel-body">
               <div class="mini-list" id="recentChats"></div>
@@ -131,18 +131,18 @@
                 <h2 class="panel-title">Learning path</h2>
                 <p class="panel-sub">Your next module is waiting</p>
               </div>
-              <a class="pill purple" href="learning.html">View path â†’</a>
+              <a class="pill purple" href="learning.html">View path →</a>
             </div>
             <div class="panel-body">
               <div class="learning-mini" id="learningMini">
                 <div class="row-between">
-                  <strong id="nextModuleTitle">Loadingâ€¦</strong>
-                  <small id="nextModuleMeta">â€”</small>
+                  <strong id="nextModuleTitle">Loading…</strong>
+                  <small id="nextModuleMeta">—</small>
                 </div>
                 <div class="progress"><div class="progress-fill" id="learningProgress" style="width:0%"></div></div>
-                <p id="nextModuleDesc">Loading your learning progressâ€¦</p>
+                <p id="nextModuleDesc">Loading your learning progress…</p>
                 <div class="row-between" style="margin-top:12px;">
-                  <small id="learningFraction" class="muted">â€”</small>
+                  <small id="learningFraction" class="muted">—</small>
                   <a class="btn btn-outline btn-sm" id="continueLearning" href="learning.html">Continue</a>
                 </div>
               </div>
@@ -152,22 +152,22 @@
 
         <div class="quick-grid section-gap">
           <a class="quick-card" href="tutor.html">
-            <span class="stat-icon purple">âœ¦</span>
+            <span class="stat-icon purple">✦</span>
             <strong>Ask the AI tutor</strong>
             <span>Explain a concept or work through a past-paper question.</span>
           </a>
           <a class="quick-card" href="homework.html">
-            <span class="stat-icon blue">âœŽ</span>
+            <span class="stat-icon blue">✎</span>
             <strong>Solve homework</strong>
             <span>Get the full working, not just the final answer.</span>
           </a>
           <a class="quick-card" href="exam.html">
-            <span class="stat-icon green">âœ“</span>
+            <span class="stat-icon green">✓</span>
             <strong>Take a mock test</strong>
             <span>Five timed questions with a full review at the end.</span>
           </a>
           <a class="quick-card" href="analytics.html">
-            <span class="stat-icon orange">â–¥</span>
+            <span class="stat-icon orange">▥</span>
             <strong>Check analytics</strong>
             <span>See your strongest subjects and where to focus next.</span>
           </a>
