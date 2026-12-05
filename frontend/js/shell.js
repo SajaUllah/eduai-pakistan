@@ -16,17 +16,17 @@ const Shell = (() => {
     {
       label: "Workspace",
       items: [
-        { key: "dashboard", href: "/dashboard", label: "Dashboard", icon: "dashboard" },
-        { key: "tutor", href: "/tutor", label: "AI Tutor", icon: "tutor", badge: "AI" },
-        { key: "homework", href: "/homework", label: "Homework", icon: "homework" },
+        { key: "dashboard", href: "dashboard.html", label: "Dashboard", icon: "dashboard" },
+        { key: "tutor", href: "tutor.html", label: "AI Tutor", icon: "tutor", badge: "AI" },
+        { key: "homework", href: "homework.html", label: "Homework", icon: "homework" },
       ],
     },
     {
       label: "Study",
       items: [
-        { key: "learning", href: "/learning", label: "Learning Path", icon: "learning" },
-        { key: "exam", href: "/exam", label: "Mock Tests", icon: "exam" },
-        { key: "analytics", href: "/analytics", label: "Analytics", icon: "analytics" },
+        { key: "learning", href: "learning.html", label: "Learning Path", icon: "learning" },
+        { key: "exam", href: "exam.html", label: "Mock Tests", icon: "exam" },
+        { key: "analytics", href: "analytics.html", label: "Analytics", icon: "analytics" },
       ],
     },
   ];
@@ -94,7 +94,7 @@ const Shell = (() => {
     if (sidebar) {
       sidebar.innerHTML = `
         <div class="sidebar-head">
-          <a class="brand" href="/dashboard" aria-label="EduAI Pakistan dashboard">
+          <a class="brand" href="dashboard.html" aria-label="EduAI Pakistan dashboard">
             ${brandMark()}
             <span><span class="brand-name">EduAI</span><span class="brand-tag">Pakistan</span></span>
           </a>
@@ -105,7 +105,7 @@ const Shell = (() => {
           <div class="side-card">
             <div class="side-card-title" id="sidePlan">Free plan</div>
             <p id="planNote">Loading your plan…</p>
-            <a class="btn btn-primary btn-block btn-sm" id="sideCta" href="/tutor">New tutor chat</a>
+            <a class="btn btn-primary btn-block btn-sm" id="sideCta" href="tutor.html">New tutor chat</a>
           </div>
           <div class="side-user">
             <div class="avatar" id="sideAvatar">SU</div>
@@ -130,7 +130,7 @@ const Shell = (() => {
         </div>
         <div class="topbar-actions">
           <span class="streak-pill" id="streakPill" title="Your current study streak">🔥 <span id="streakValue">0</span>-day streak</span>
-          <a class="topbar-avatar" id="topbarAvatar" href="/dashboard" title="Your profile" aria-label="Open dashboard">SU</a>
+          <a class="topbar-avatar" id="topbarAvatar" href="dashboard.html" title="Your profile" aria-label="Open dashboard">SU</a>
         </div>`;
     }
 
@@ -162,7 +162,7 @@ const Shell = (() => {
         logoutBtn.disabled = true;
         try {
           await API.logout();
-          window.location.replace("/");
+          window.location.replace("index.html");
         } catch (error) {
           logoutBtn.disabled = false;
           UI.toast(error.message, "error");
@@ -219,15 +219,15 @@ const Shell = (() => {
         note.textContent =
           "Your free tutor chats are used up. Mock tests and homework are still unlimited.";
         cta.textContent = "Take a mock test";
-        cta.href = "/exam";
+        cta.href = "exam.html";
       } else if (user.sessions_left >= 9999) {
         note.textContent = "Unlimited tutor chats with your plan.";
         cta.textContent = "New tutor chat";
-        cta.href = "/tutor";
+        cta.href = "tutor.html";
       } else {
         note.textContent = `${user.sessions_left} of ${user.sessions_limit} free tutor chats left.`;
         cta.textContent = "New tutor chat";
-        cta.href = "/tutor";
+        cta.href = "tutor.html";
       }
     }
 
@@ -291,3 +291,4 @@ const Shell = (() => {
 })();
 
 window.Shell = Shell;
+
