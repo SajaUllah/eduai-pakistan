@@ -178,7 +178,7 @@
   } else {
     recent.innerHTML = chats
       .map(
-        (chat) => `<a class="mini-item" href="/tutor?chat=${encodeURIComponent(chat.id)}">
+        (chat) => `<a class="mini-item" href="tutor.html?chat=${encodeURIComponent(chat.id)}">
           <span class="mini-icon">✦</span>
           <span class="mini-text">
             <strong>${UI.escapeHtml(chat.title || "Untitled chat")}</strong>
@@ -206,7 +206,7 @@
     $("#nextModuleMeta").textContent = `${learning.total}/${learning.total}`;
     $("#nextModuleDesc").textContent = "You’ve completed every module. Revisit any topic whenever you need a refresher.";
     $("#continueLearning").textContent = "Review modules";
-    $("#continueLearning").href = "/learning";
+    $("#continueLearning").href = "learning.html";
   }
 
   document.title = `Dashboard — ${user.name} · EduAI Pakistan`;

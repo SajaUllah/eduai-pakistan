@@ -336,8 +336,8 @@
       </div>
       <div class="row" style="justify-content:center; flex-wrap:wrap;">
         <button class="btn btn-primary" type="button" data-action="restart">Take another test</button>
-        <a class="btn btn-outline" href="/tutor">Review with the tutor</a>
-        <a class="btn btn-ghost" href="/analytics">See analytics</a>
+        <a class="btn btn-outline" href="tutor.html">Review with the tutor</a>
+        <a class="btn btn-ghost" href="analytics.html">See analytics</a>
       </div>
       <div class="review-list">${review || `<div class="panel-empty"><strong>No review available</strong>Start a new test to see explanations.</div>`}</div>
     </div>`;

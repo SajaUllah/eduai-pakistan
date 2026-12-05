@@ -74,7 +74,7 @@
   function paintSubjects(subjects) {
     subjectCount.textContent = `${subjects.length} ${UI.plural(subjects.length, "subject")}`;
     if (!subjects.length) {
-      subjectList.innerHTML = `<div class="panel-empty"><strong>No subject data yet</strong>Take a mock test and your scores will be broken down here. <a class="auth-link" href="/exam">Start one now</a>.</div>`;
+      subjectList.innerHTML = `<div class="panel-empty"><strong>No subject data yet</strong>Take a mock test and your scores will be broken down here. <a class="auth-link" href="exam.html">Start one now</a>.</div>`;
       return;
     }
 
@@ -121,7 +121,7 @@
       insightText.textContent =
         "You have not completed a mock test yet. One five-question test gives you a subject breakdown and a score to improve from.";
       insightAction.textContent = "Take your first mock test";
-      insightAction.href = "/exam";
+      insightAction.href = "exam.html";
       return;
     }
 
@@ -135,7 +135,7 @@
         weakest.average
       )}%. Revise the related learning module, then retake a short test while the method is fresh.`;
       insightAction.textContent = "Practise with a mock test";
-      insightAction.href = "/exam";
+      insightAction.href = "exam.html";
       return;
     }
 
@@ -143,7 +143,7 @@
       insightTitle.textContent = "Build a steadier week";
       insightText.textContent = `You were active on ${activeDays} of the last 7 days. Short, regular sessions protect your streak better than one long cram session.`;
       insightAction.textContent = "Open a learning module";
-      insightAction.href = "/learning";
+      insightAction.href = "learning.html";
       return;
     }
 
@@ -152,7 +152,7 @@
       insightText.textContent =
         "Your scores are healthy, but asking the tutor to explain mistakes is the fastest way to close the last few gaps.";
       insightAction.textContent = "Open the AI tutor";
-      insightAction.href = "/tutor";
+      insightAction.href = "tutor.html";
       return;
     }
 
@@ -161,7 +161,7 @@
       strongest.average
     )}% in ${strongest.subject}. Keep it warm with one timed review a week, then spend extra time on your next weakest topic.`;
     insightAction.textContent = "Take another mock test";
-    insightAction.href = "/exam";
+    insightAction.href = "exam.html";
   }
 
   try {
