@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    EduAI Pakistan - shared application styles
    ========================================================================== */
 
@@ -659,7 +659,7 @@ p {
 }
 
 .check input:checked::after {
-  content: "âœ“";
+  content: "✓";
   color: white;
   font-size: 10px;
   font-weight: 800;
@@ -2261,8 +2261,8 @@ p {
   color: var(--muted);
   line-height: 1.5;
 }
-.lesson::before { content: "â—‹"; color: var(--muted-2); font-size: 8px; margin-top: 2px; }
-.module-card.completed .lesson::before { content: "â—"; color: var(--green); }
+.lesson::before { content: "○"; color: var(--muted-2); font-size: 8px; margin-top: 2px; }
+.module-card.completed .lesson::before { content: "●"; color: var(--green); }
 
 .module-footer {
   display: flex;
